@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resumo Pós-Aula — Lucas — CZK English</title>
+
+  <script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=N1HZtaZS1qhmPcF2-9tGukQZ4FuwD5g_hyXP573cvYLgcQrsFCn49ND-p-DuniMvvcA0ETvZTu1kc85zQ5SyjcQ0g1T7ie1Zg_RshZYNZAQ88rzM18R9dZPLVNQroi8MOa7RbSqgR_HLp2WM1lE_ID6fkbGcS7Tf8lUE9QM7zUr0GqOSJ8WzFLuRSDZOkkb4ZVBF59mjfNQ9tqVi3NAhu-szXKUZuTVSPoZvzS9rBeFZxhVzj9hgW-0LLF5qJpJwUg5izOnHiyWf_Axbd-U5WQ" charset="UTF-8"></script><style>
+    :root{
+      --page-bg: #f4f7fa;
+      --card-bg: #fff;
+      --accent: #2f86e6;
+      --accent-dark: #1f6fd1;
+      --green: #36b37e;
+      --muted: #6b7280;
+      --border: #e6eef8;
+      --box-radius: 12px;
+      --card-width: 720px;
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      padding:0;
+      background:var(--page-bg);
+      font-family:Inter, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    .wrap{
+      min-height:100%;
+      display:flex;
+      align-items:flex-start;
+      justify-content:center;
+      padding:48px 20px;
+    }
+
+    .card{
+      width:100%;
+      max-width:var(--card-width);
+      background:var(--card-bg);
+      border-radius:18px;
+      padding:28px;
+      box-shadow:0 6px 22px rgba(33,47,60,0.06);
+      border:1px solid rgba(15,33,64,0.03);
+    }
+
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:flex-start;
+      gap:12px;
+      margin-bottom:8px;
+    }
+
+    .badge{
+      background:linear-gradient(180deg,#fff,#f2fbff);
+      border:1px solid var(--border);
+      padding:8px 12px;
+      border-radius:999px;
+      color:var(--accent);
+      font-weight:700;
+      font-size:0.85rem;
+    }
+
+    h1{
+      margin:0;
+      font-size:1.3rem;
+      color:#0f1724;
+    }
+
+    .meta{
+      color:var(--muted);
+      font-size:0.92rem;
+      margin-top:6px;
+    }
+
+    .actions{
+      display:flex;
+      gap:10px;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:10px 14px;
+      border-radius:10px;
+      border:none;
+      background:var(--accent);
+      color:#fff;
+      text-decoration:none;
+      font-weight:600;
+      cursor:pointer;
+      box-shadow:0 6px 14px rgba(47,134,230,0.12);
+    }
+
+    .btn.secondary{
+      background:#fff;
+      color:var(--accent);
+      border:1px solid var(--border);
+      box-shadow:none;
+    }
+
+    main{margin-top:18px;}
+    section{margin-top:18px;}
+
+    .panel{
+      background:#fbfdff;
+      border-radius:12px;
+      padding:16px;
+      border:1px solid var(--border);
+    }
+
+    .outline-card{
+      border-radius:10px;
+      border:1px solid var(--border);
+      padding:16px;
+      background:#fff;
+    }
+
+    .vocab-grid{
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+      margin-top:10px;
+    }
+
+    .vocab{
+      flex:1;
+      min-width:220px;
+      border-radius:10px;
+      padding:14px;
+      border:2px solid #dfeefe;
+      background:#fff;
+    }
+
+    .vocab.green{
+      border-color:#c9f3dc;
+      background:#f5fff6;
+    }
+
+    .vocab h3{
+      margin:0;
+      font-size:1rem;
+      color:#154360;
+    }
+
+    .vocab p{
+      margin:8px 0 0 0;
+      color:var(--muted);
+      font-size:0.95rem;
+    }
+
+    .media-row{
+      display:flex;
+      gap:14px;
+      margin-top:12px;
+      flex-wrap:wrap;
+    }
+
+    .media-btn{
+      background:#fff;
+      border:1px solid var(--border);
+      padding:12px 16px;
+      border-radius:10px;
+      font-weight:700;
+      color:var(--accent);
+      text-decoration:none;
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      min-width:200px;
+      justify-content:center;
+    }
+
+    .homework{
+      background:#f3fff6;
+      border:1px solid #d7f5df;
+      border-radius:10px;
+      padding:14px;
+      margin-top:10px;
+    }
+
+    .speaking{
+      margin-top:18px;
+      padding:16px;
+      border-radius:12px;
+      background:linear-gradient(180deg,#ffffff,#fbfdff);
+      border:1px solid var(--border);
+      max-width:640px;
+    }
+
+    .speaking h2{
+      margin:0 0 10px 0;
+      font-size:1.05rem;
+      color:#0f1724;
+    }
+
+    .talk-table{
+      width:100%;
+      border-collapse:collapse;
+      border-radius:10px;
+      overflow:hidden;
+      background:#fff;
+      border:1px solid #e1e9f5;
+      font-size:0.9rem;
+    }
+
+    .talk-table th,
+    .talk-table td{
+      padding:8px 10px;
+      text-align:left;
+    }
+
+    .talk-table th{
+      background:#eef4ff;
+      color:#1b3556;
+      font-weight:700;
+      border-bottom:1px solid #dde6fa;
+    }
+
+    .row-teacher{
+      background:#e7f2ff;
+    }
+
+    .row-student{
+      background:#e8f7ef;
+    }
+
+    .talk-label{
+      font-weight:700;
+    }
+
+    .talk-percent{
+      font-weight:700;
+      color:#0f1724;
+    }
+
+    .talk-time{
+      color:var(--muted);
+    }
+
+    footer{
+      margin-top:20px;
+      color:var(--muted);
+      font-size:0.9rem;
+      text-align:center;
+    }
+
+    @media (max-width:720px){
+      .card{padding:18px;border-radius:14px;}
+      .vocab-grid{flex-direction:column;}
+      .media-row{flex-direction:column;}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <article class="card" role="main">
+      <header>
+        <div>
+          <div style="display:flex;gap:10px;align-items:center;">
+            <span class="badge">PÓS-AULA</span>
+            <h1>Business English — Workplace culture e apresentações formais</h1>
+          </div>
+          <div class="meta" style="margin-top:8px;">
+            <strong>Professor:</strong> César &nbsp;•&nbsp;
+            <strong>Aluno:</strong> Lucas &nbsp;•&nbsp;
+            <strong>Data:</strong> 30/03/2026
+          </div>
+        </div>
+
+        <div class="actions">
+          <a class="btn" href="#" onclick="window.print();return false;">Imprimir / Salvar PDF</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="panel">
+          <p style="margin:0;font-weight:600;color:#08325a;">
+            Revisão de vocabulário de trabalho, leitura guiada de diálogo sobre cultura empresarial e prática de expressões formais em contexto profissional.
+          </p>
+        </section>
+
+        <section>
+          <h2 style="margin-bottom:8px;">Resumo da Aula</h2>
+          <div class="outline-card">
+            <p style="margin:0 0 8px 0;">
+              Nesta aula, começamos com uma conversa sobre <strong>rotina de trabalho</strong>, carga de tarefas e limites profissionais. Você praticou ideias como <em>it never ends</em>, <em>I push myself</em>, <em>do my part</em> e também falou sobre motivação, salário e pressão no trabalho.
+            </p>
+            <p style="margin:0 0 8px 0;">
+              Depois, entramos no <strong>livro</strong> com um tema de comportamento e opinião. Você descreveu imagens e comentou situações do dia a dia, como dormir com animais na cama, higiene, espaço no transporte público e comportamentos considerados aceitáveis ou incômodos. Houve bastante foco em transformar ideias soltas em frases mais naturais em inglês.
+            </p>
+            <p style="margin:0 0 8px 0;">
+              Na parte principal da aula, trabalhamos um diálogo sobre <strong>apresentações profissionais e cultura da empresa</strong>. Vimos expressões como <em>in person</em>, <em>for the whole month</em>, <em>heading back</em>, <em>small world</em>, <em>first-name basis</em> e <em>get a handle on company culture</em>. Também praticamos como entender perguntas de compreensão do texto e como responder com mais precisão, prestando atenção ao tempo verbal e ao contexto.
+            </p>
+          </div>
+        </section>
+
+        <section>
+          <h2 style="margin-bottom:8px;">Key Vocabulary</h2>
+          <div class="vocab-grid">
+            <div class="vocab">
+              <h3>first-name basis</h3>
+              <p style="margin-top:8px;font-size:0.92rem;color:var(--muted);">
+                <em>(pt) costume de chamar as pessoas pelo primeiro nome</em><br>
+                <small>At my company, everyone is on a first-name basis.</small>
+              </p>
+            </div>
+            <div class="vocab green">
+              <h3>get a handle on</h3>
+              <p style="margin-top:8px;font-size:0.92rem;color:var(--muted);">
+                <em>(pt) entender melhor / pegar o jeito / se adaptar</em><br>
+                <small>I need to get a handle on the company culture.</small>
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2 style="margin-bottom:8px;">Vocabulário da aula</h2>
+          <div class="outline-card">
+            <h3 style="margin-top:0;">Trabalho e rotina</h3>
+            <ul>
+              <li><strong>it never ends</strong> – isso nunca acaba</li>
+              <li><strong>overworked</strong> – sobrecarregado de trabalho</li>
+              <li><strong>push myself</strong> – me pressionar / exigir muito de mim mesmo</li>
+              <li><strong>do my part</strong> – fazer a minha parte</li>
+              <li><strong>salary</strong> – salário</li>
+              <li><strong>motivates me</strong> – me motiva</li>
+            </ul>
+
+            <h3>Comportamento e descrição</h3>
+            <ul>
+              <li><strong>allergic</strong> – alérgico</li>
+              <li><strong>hygienic</strong> – higiênico</li>
+              <li><strong>fur</strong> – pelo de animal</li>
+              <li><strong>barefoot</strong> – descalço</li>
+              <li><strong>spread their legs</strong> – abrir as pernas / ocupar mais espaço</li>
+              <li><strong>makeup</strong> – maquiagem</li>
+              <li><strong>in person</strong> – pessoalmente</li>
+            </ul>
+
+            <h3>Diálogo do livro</h3>
+            <ul>
+              <li><strong>for the whole month</strong> – durante o mês inteiro</li>
+              <li><strong>aren’t you?</strong> – não é?/não vai?/né? (question tag)</li>
+              <li><strong>heading back</strong> – voltando / retornando</li>
+              <li><strong>small world</strong> – que mundo pequeno</li>
+              <li><strong>orientation and training</strong> – integração e treinamento</li>
+              <li><strong>first-name basis</strong> – costume de usar o primeiro nome</li>
+              <li><strong>titles and last names</strong> – títulos e sobrenomes</li>
+              <li><strong>suggest otherwise</strong> – sugerir o contrário</li>
+              <li><strong>get a handle on</strong> – entender melhor / se adaptar</li>
+              <li><strong>company culture</strong> – cultura da empresa</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2 style="margin-bottom:8px;">Frases modelo da aula</h2>
+          <div class="outline-card">
+            <ul>
+              <li>It never ends.</li>
+              <li>I push myself a lot at work.</li>
+              <li>I just do my part.</li>
+              <li>Dogs shouldn’t be allowed in people’s beds.</li>
+              <li>Men shouldn’t spread their legs on the subway.</li>
+              <li>They are putting on makeup.</li>
+              <li>It was nice to meet you in person.</li>
+              <li>You’re planning to be here for the whole month, aren’t you?</li>
+              <li>I need to get a handle on company culture here.</li>
+              <li>Is everyone on a first-name basis?</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2 style="margin-bottom:8px;">Correções importantes</h2>
+          <div class="outline-card">
+            <ul>
+              <li><strong>Every time you have a lot of job</strong> → <strong>every time you have a lot of work</strong>.<br>Para falar de trabalho de forma geral, o mais natural aqui é <em>work</em>, não <em>job</em>.</li>
+              <li><strong>I do in my time</strong> → <strong>I do it in my own time</strong> / <strong>I do it at my own pace</strong>.<br>Faltava o objeto e uma estrutura mais natural.</li>
+              <li><strong>It’s critical?</strong> → <strong>Is it critical?</strong><br>Em perguntas, o verbo auxiliar vem antes.</li>
+              <li><strong>I think it motivates myself</strong> → <strong>I think it motivates me</strong>.<br>Depois de <em>motivate</em>, usamos <em>me</em>, não <em>myself</em>, nesse caso.</li>
+              <li><strong>He don’t use...</strong> → <strong>He doesn’t use...</strong><br>No presente simples com <em>he/she/it</em>, usamos <em>doesn’t</em>.</li>
+              <li><strong>She think Antonio was...</strong> → <strong>She thought Antonio was...</strong><br>A frase pedia passado: <em>thought</em>.</li>
+              <li><strong>Where is Antonio?</strong> como resposta para <em>Where is Antonio heading back to?</em> → foco correto: <strong>Where is he going back to?</strong><br><em>Heading back</em> indica retorno, não localização atual.</li>
+              <li><strong>Theirs legs</strong> → <strong>their legs</strong>.<br><em>Their</em> é adjetivo possessivo; <em>theirs</em> funciona sozinho.</li>
+              <li><strong>They are making up</strong> → <strong>They are putting on makeup</strong> / <strong>They are wearing makeup</strong>.<br><em>Make up</em> pode soar ambíguo; nesse contexto, a forma mais clara é <em>putting on makeup</em>.</li>
+              <li><strong>See</strong> → <strong>sees</strong> em <em>when she sees Antonio</em>.<br>No presente simples, com <em>she</em>, o verbo recebe <em>-s</em>.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2 style="margin-bottom:8px;">Transcrição &amp; Gravação</h2>
+          <div class="media-row">
+            <a class="media-btn" href="#" role="button">📄 Acessar transcrição</a>
+            <a
+              class="media-btn"
+              href="https://youtu.be/JKW3UiWoo-w"
+              target="_blank"
+              rel="noopener noreferrer"
+              role="button"
+              style="background:linear-gradient(180deg,#1f6fd1,#2f86e6);color:#fff;border:none;min-width:260px;"
+            >
+              🎥 Assistir gravação (acesso privado)
+            </a>
+          </div>
+        </section>
+
+        <section class="speaking" aria-label="Distribuição de fala">
+          <h2>Tempo de Fala (Talk Time)</h2>
+          <table class="talk-table">
+            <thead>
+              <tr>
+                <th>Quem falou</th>
+                <th>Porcentagem</th>
+                <th>Duração aproximada</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-teacher">
+                <td><span class="talk-label">César (Professor)</span></td>
+                <td><span class="talk-percent">62%</span></td>
+                <td class="talk-time">~31 minutos</td>
+              </tr>
+              <tr class="row-student">
+                <td><span class="talk-label">Lucas</span></td>
+                <td><span class="talk-percent">38%</span></td>
+                <td class="talk-time">~19 minutos</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section>
+          <h2 style="margin-bottom:8px;">Homework</h2>
+          <div class="homework">
+            <p style="margin:0 0 8px 0;">
+              📌 <strong>Lição de casa (como combinado em aula):</strong>
+            </p>
+            <ul style="margin:0 0 6px 18px;padding:0;font-size:0.94rem;color:var(--muted);">
+              <li>Ler o pós-aula de 2 a 3x na semana.</li>
+            </ul>
+          </div>
+
+          <div style="margin-top:14px;">
+            <a class="btn" href="https://wa.me" style="background:#25D366;border-radius:10px;box-shadow:none;">
+              💬 Falar comigo no WhatsApp
+            </a>
+          </div>
+        </section>
+
+      </main>
+
+      <footer>
+        <p style="margin:18px 0 0 0;color:var(--muted);font-size:0.9rem;">
+          © 2025 CZK English • Este conteúdo é exclusivo para fins educacionais. • Suporte: czkenglish@gmail.com
+        </p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
